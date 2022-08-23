@@ -18,6 +18,7 @@ Export of the following Blender objects is supported:
   - Glossy BSDF
   - Emission BSDF
   - Glass BSDF
+  - Principled BSDF
   - Image Texture
   - Vertex Colors
   - Mix Shader
