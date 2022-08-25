@@ -8,7 +8,7 @@ Note that the add-on requires *Blender 2.93 and above* to function.
 > ⚠️ Note that the `latest` release can be unstable. Use the latest official release unless you know what you are doing.
 2. In Blender, go to **Edit** -> **Preferences** and open the **Add-ons** panel. Click on **Install...** and browse to the `mitsuba-blender.zip` file. Press **Install Add-on**.
 > ℹ️ If you already have another version of the add-on installed, please remove it first.
-3. Search for `Mitsuba-Blender` in the add-on search bar to locate the newly installed add-on. Click on the checkbox next to the add-on name to activate it.
+3. Search for `Mitsuba-Blender` in the add-on search bar on the top right to locate the newly installed add-on. Click on the checkbox next to the add-on name to activate it.
 > ℹ️ You can find more information on how to install 3rd party add-ons in the [Blender manual](https://docs.blender.org/manual/en/dev/editors/preferences/addons.html#rd-party-add-ons).
 
 ![Blender Add-on Preferences](https://user-images.githubusercontent.com/22654601/186668137-db2cc292-0184-4e1a-b750-f7398a8b0c53.jpg)
@@ -27,5 +27,12 @@ Note that the add-on requires *Blender 2.93 and above* to function.
 > ℹ️ Note that if you wish to switch between the official Mitsuba release and a custom version, you will need to restart Blender as instructed by the status message in the add-on preferences.
 
 ## How to Update
+
+1. In Blender, go to **Edit** -> **Preferences** and open the **Add-ons** panel.
+2. Search for `Mitsuba-Blender` in the add-on search bar on the top right to locate the add-on.
+3. Click on the checkbox next to the add-on name to de-activate it.
+4. Click on **Remove**. This will remove the add-on files from the disk.
+5. **Restart Blender**.
+6. Refer to the previous section to install the other add-on version.
 
 ## How to Remove
