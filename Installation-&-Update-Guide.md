@@ -16,6 +16,7 @@ Note that the add-on requires *Blender 2.93 and above* to function.
 4. To install the required add-on dependencies, first expand the `Mitsuba-Blender` add-on item.
 5. The Mitsuba modules can be installed either using Python's `pip` module or can be manually compiled.
   - **Install with `pip`**: Click on *Install dependencies using pip*.
+  > ℹ️ Blender will appear to hang while the packages are being downloaded, do not interrupt it.
   - **Install manually**: 
     1. Follow the official instructions to [compile Mitsuba](https://mitsuba.readthedocs.io/en/latest/src/developer_guide/compiling.html).
     2. Check *Use custom Mitsuba path* in the *Advanced Settings* section.
