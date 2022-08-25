@@ -1,4 +1,4 @@
-This page provides in-depth instructions to install, update and remove the add-on. 
+This page provides in-depth instructions to install, update and uninstall the add-on. 
 
 Note that the add-on requires *Blender 2.93 and above* to function.
 
@@ -35,4 +35,10 @@ Note that the add-on requires *Blender 2.93 and above* to function.
 5. **Restart Blender**.
 6. Refer to the previous section to install the other add-on version.
 
-## How to Remove
+## How to Uninstall
+
+1. In Blender, go to **Edit** -> **Preferences** and open the **Add-ons** panel.
+2. Search for `Mitsuba-Blender` in the add-on search bar on the top right to locate the add-on.
+3. Click on the checkbox next to the add-on name to de-activate it.
+4. Click on **Remove**. This will remove the add-on files from the disk.
+5. **Restart Blender**.
